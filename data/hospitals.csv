@@ -1,0 +1,6 @@
+id,name,lat,lng,total_beds,icu_beds,oxygen_capacity
+1,City General Hospital,40.7128,-74.006,500,50,1000
+2,Mercy Medical Center,40.7282,-73.9942,300,30,600
+3,Westside trauma Base,40.7484,-73.9857,400,40,800
+4,East Clinic,40.7306,-73.9352,150,15,300
+5,North Shore Hospital,40.76,-73.98,600,60,1200
